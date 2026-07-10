@@ -1,2 +1,23 @@
-# SQL-Database-Management
-Designed and implemented a relational database management system using SQL Server. Developed normalized database tables, implemented CRUD operations, joins, constraints, and SQL queries to efficiently manage and retrieve data while demonstrating core database design and SQL programming concepts.
+# SQL Database Management
+
+## Overview
+Database design and SQL query project using SQL Server.
+
+## Features
+- CRUD
+- Joins
+- Views
+- Constraints
+
+## Technologies Used
+- SQL Server
+- SSMS
+
+## Installation
+Follow the project instructions and install dependencies from requirements.txt (if provided).
+
+## Author
+Ankit Dagar
+
+## License
+MIT
